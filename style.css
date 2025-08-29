@@ -1,0 +1,52 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: rgba(98, 255, 0, 0.296);
+    color: rgb(0, 42, 255);
+}
+h1,h2,h3{
+    color: blue;
+}
+.lead{
+    font-size: 1.2em;
+    color: blue;
+}
+.highlight{
+    background-color: blue;
+    font-style: italic;
+}
+#intro{
+    border-left: 4px solid blue;
+    padding-left: 10px;
+}a[title]{
+    text-decoration: underline dotted;
+}
+a[data-active="true"]{
+    font-weight: bold;
+    color: green;
+}
+input[type="text"]{
+    background-color: blue;
+}
+a:hover{
+    color: green;
+}
+li:nth-child(odd){
+    background-color: blueviolet;
+}
+p::after{
+    content: "⭐Star";
+    color: gold;
+}
+form label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+form input[type="submit"]{
+    background-color: blueviolet;
+    color: black;
+    border: none;
+    margin-top: 10px;
+}
